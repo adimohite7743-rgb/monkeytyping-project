@@ -1,0 +1,233 @@
+
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap');
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Main body */
+body {
+    background: #181a24;
+    color: #e4e4e7;
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+}
+
+/* Main container */
+.container {
+    width: 100%;
+    max-width: 1250px;
+    margin: auto;
+    padding: 45px 35px;
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    color: #facc15;
+    font-size: 32px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 45px;
+}
+
+/* Statistics section */
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 55px;
+}
+
+/* Individual stats card */
+.stats div {
+    background: #222533;
+    border: 1px solid #303446;
+    border-radius: 14px;
+    width: 150px;
+    padding: 20px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.stats div:hover {
+    border-color: #facc15;
+    transform: translateY(-4px);
+}
+
+/* Stats heading */
+.stats h3 {
+    color: #9295a5;
+    font-size: 13px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+/* Stats values */
+.stats p {
+    color: #facc15;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+/* Typing area */
+.text-display {
+    width: 100%;
+    min-height: 220px;
+
+    font-family: 'Roboto Mono', monospace;
+    font-size: 30px;
+    line-height: 1.9;
+    letter-spacing: 1px;
+    word-spacing: 5px;
+
+    color: #646a7b;
+    cursor: text;
+    overflow: hidden;
+
+    padding: 10px 5px;
+}
+
+/* Individual characters */
+.text-display span {
+    position: relative;
+}
+
+/* Correct characters */
+.correct {
+    color: #e4e4e7;
+}
+
+/* Incorrect characters */
+.wrong {
+    color: #fb7185;
+    text-decoration: underline;
+    text-decoration-color: #fb7185;
+}
+
+/* Current typing position */
+.current {
+    border-left: 3px solid #facc15;
+    animation: cursorBlink 1s infinite;
+}
+
+@keyframes cursorBlink {
+    50% {
+        border-color: transparent;
+    }
+}
+
+/* Hidden textarea */
+#input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* Buttons container */
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    margin-top: 45px;
+}
+
+/* Common button design */
+button {
+    padding: 13px 38px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+
+    border: 1px solid transparent;
+    border-radius: 10px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Start button */
+#startBtn {
+    background: #facc15;
+    color: #181a24;
+}
+
+#startBtn:hover {
+    background: #fde047;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 20px #facc1530;
+}
+
+/* Reset button */
+#resetBtn {
+    background: #292d3d;
+    color: #c4c6d0;
+    border-color: #41465a;
+}
+
+#resetBtn:hover {
+    background: #383d50;
+    color: #ffffff;
+    transform: translateY(-3px);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+
+    .container {
+        padding: 30px 18px;
+    }
+
+    h1 {
+        font-size: 26px;
+        margin-bottom: 35px;
+    }
+
+    .stats {
+        gap: 10px;
+        margin-bottom: 35px;
+    }
+
+    .stats div {
+        width: 110px;
+        padding: 15px 8px;
+    }
+
+    .stats p {
+        font-size: 23px;
+    }
+
+    .text-display {
+        font-size: 22px;
+        line-height: 1.8;
+    }
+
+    .buttons {
+        margin-top: 30px;
+    }
+
+    button {
+        padding: 11px 28px;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .stats div {
+        width: 95px;
+    }
+
+    .text-display {
+        font-size: 19px;
+    }
+
+}
+
+
